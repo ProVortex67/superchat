@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pulse Chat</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <script src="/socket.io/socket.io.js"></script>
+</head>
+<body>
+
+<div id="name-overlay">
+    <div class="name-box">
+
+        <h1>Pulse Chat</h1>
+
+        <p>Join the global chat 🌍</p>
+
+        <input
+            type="text"
+            id="name-input"
+            placeholder="Enter your name"
+            maxlength="20"
+        >
+
+        <button id="join-btn">Enter Chat</button>
+
+    </div>
+</div>
+
+<div class="app">
+
+    <header>
+
+        <div>
+            <h2>Pulse 🌍</h2>
+            <p>Global Chat Room</p>
+        </div>
+
+        <div id="online-count">
+            0 online
+        </div>
+
+    </header>
+
+    <div id="messages"></div>
+
+    <div id="admin-panel" class="hidden">
+        <h3>Admin Panel</h3>
+
+        <button onclick="clearChat()">
+            Clear Chat
+        </button>
+    </div>
+
+    <div class="input-area">
+
+        <textarea
+            id="message-input"
+            placeholder="Type a message..."
+        ></textarea>
+
+        <button id="send-btn">
+            Send
+        </button>
+
+    </div>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
